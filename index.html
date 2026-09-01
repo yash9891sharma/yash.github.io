@@ -1,111 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yash Sharma | Portfolio</title>
-    <style>
-        :root {
-            --primary: #2563eb;
-            --dark: #1e293b;
-            --light: #f8fafc;
-            --text: #334155;
-        }
-        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--light); color: var(--text); line-height: 1.6; }
-        header { background: var(--dark); color: white; padding: 3rem 1rem; text-align: center; }
-        .container { max-width: 900px; margin: auto; padding: 2rem; }
-        h1, h2 { color: var(--primary); }
-        .card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 1.5rem; }
-        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
-        .badge { background: #dbeafe; color: var(--primary); padding: 0.5rem; border-radius: 4px; text-align: center; font-weight: bold; font-size: 0.9rem; }
-        .footer { text-align: center; padding: 2rem; font-size: 0.9rem; color: #64748b; }
-        a { color: var(--primary); text-decoration: none; font-weight: bold; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Sharma | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+    .header { background: #0f172a; color: #ffffff; padding: 40px 20px; text-align: center; }
+    .header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    .header p { color: #94a3b8; font-size: 1.1rem; }
+    .header .contact { margin-top: 10px; font-size: 0.95rem; color: #cbd5e1; }
+    
+    .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    section { background: #ffffff; padding: 25px; border-radius: 10px; margin-bottom: 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.07); }
+    h2 { color: #2563eb; font-size: 1.5rem; margin-bottom: 15px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
+    
+    /* Skills Tags */
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .skill-tag { background: #eff6ff; color: #1d4ed8; padding: 6px 14px; border-radius: 6px; font-weight: 500; font-size: 0.9rem; border: 1px solid #bfdbfe; }
+    
+    /* Project Cards */
+    .project-card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 15px; background: #fafafa; }
+    .project-card h3 { color: #0f172a; margin-bottom: 8px; }
+    .project-card p { color: #475569; font-size: 0.95rem; margin-bottom: 12px; }
+    .btn { display: inline-block; padding: 6px 14px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; font-size: 0.85rem; font-weight: 500; margin-right: 8px; }
+    .btn:hover { background: #1d4ed8; }
+    .btn-secondary { background: #475569; }
+    .btn-secondary:hover { background: #334155; }
+  </style>
 </head>
 <body>
 
-<header>
+  <!-- Header Section -->
+  <header class="header">
     <h1>Yash Sharma</h1>
-    <p>BCA Student | Full Stack Developer | Data Enthusiast</p>
-    <p>Greater Noida | [cite_start]+91 8882770527 [cite: 1, 2]</p>
-</header>
-
-<div class="container">
-    <section>
-        <h2>About Me</h2>
-        [cite_start]<p>I am an organized and hardworking BCA student at Vishveshwarya Group of Institutions[cite: 4, 6]. [cite_start]I specialize in frontend development and have a strong interest in AI and Data Analytics[cite: 16, 44, 45].</p>
-    </section>
-
-    <section>
-        <h2>Technical Skills</h2>
-        <div class="skills-grid">
-            [cite_start]<div class="badge">HTML & CSS [cite: 28, 32]</div>
-            [cite_start]<div class="badge">JavaScript [cite: 19]</div>
-            [cite_start]<div class="badge">Power BI [cite: 35]</div>
-            [cite_start]<div class="badge">Advanced Excel [cite: 34]</div>
-            [cite_start]<div class="badge">Web Design [cite: 31]</div>
-            [cite_start]<div class="badge">AI Basics [cite: 45]</div>
-        </div>
-    </section>
-
-    <section>
-        <h2>Projects</h2>
-        <div class="card">
-            [cite_start]<h3>Web-Based Calculator [cite: 21]</h3>
-            [cite_start]<p>Built a functional calculator using HTML and CSS to practice frontend structure and design[cite: 21, 24].</p>
-        </div>
-        <div class="card">
-            [cite_start]<h3>Marketing Campaign Lead [cite: 23]</h3>
-            [cite_start]<p>Led a 3-member team to coordinate and execute a marketing campaign[cite: 23].</p>
-        </div>
-    </section>
-
-    <section>
-        <h2>Education</h2>
-        [cite_start]<p><strong>BCA (Computer Science)</strong> - Vishveshwarya Group of Institutions (2024-2027) [cite: 6, 7]</p>
-        <p><strong>Senior Secondary (XII)</strong> - 85% | [cite_start]<strong>Secondary (X)</strong> - 83% [cite: 11, 14]</p>
-    </section>
-
-    <section>
-        <h2>Certifications</h2>
-        <ul>
-            [cite_start]<li>Full Stack Development - Winnovation Education [cite: 16, 18]</li>
-            [cite_start]<li>AI for Beginners - HP [cite: 45]</li>
-            [cite_start]<li>Critical Thinking in the AI Era - HP [cite: 44]</li>
-        </ul>
-    </section>
-</div>
-
-<div class="footer">
-    [cite_start]<p>Contact: yash3millak43@gmail.com [cite: 2]</p>
-    <p>&copy; 2026 Yash Sharma. All rights reserved.</p>
-</div>
-<!-- Projects Section -->
-<section id="projects" class="projects-section">
-  <h2>Featured Projects</h2>
-  
-  <div class="projects-container">
-    <!-- Nexus Agent Project Card -->
-    <div class="project-card">
-      <h3>Nexus Agent — Self-Correcting RAG</h3>
-      <p>
-        An autonomous agentic RAG pipeline built with LangGraph, Groq (Qwen), ChromaDB, and Tavily web search to eliminate hallucinations and dynamically retrieve web data.
-      </p>
-      
-      <div class="tech-stack">
-        <span>LangGraph</span>
-        <span>Groq</span>
-        <span>ChromaDB</span>
-        <span>Tavily</span>
-        <span>Streamlit</span>
-      </div>
-
-      <div class="project-links" style="margin-top: 15px;">
-        <a href="https://yash-nexus-agent.streamlit.app/" target="_blank" class="btn">Live Demo</a>
-        <a href="https://github.com/yash9891sharma/NexusAgent" target="_blank" class="btn">GitHub Code</a>
-      </div>
+    <p>BCA Student | Generative AI & Frontend Developer</p>
+    <div class="contact">
+      Greater Noida, India &nbsp;|&nbsp; +91 8882770527 &nbsp;|&nbsp; 
+      <a href="https://github.com/yash9891sharma" style="color: #60a5fa; text-decoration: none;">GitHub</a>
     </div>
+  </header>
+
+  <div class="container">
+
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am an organized and driven BCA student at Vishveshwarya Group of Institutions. Specializing in Generative AI development and modern frontend technologies, I build autonomous LLM agents and data-driven web applications.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">LangGraph</span>
+        <span class="skill-tag">Groq API</span>
+        <span class="skill-tag">ChromaDB</span>
+        <span class="skill-tag">Tavily Search</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">HTML & CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Streamlit</span>
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">Advanced Excel</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <!-- Nexus Agent -->
+      <div class="project-card">
+        <h3>Nexus Agent — Self-Correcting Autonomous RAG</h3>
+        <p>
+          An autonomous agentic RAG pipeline built with LangGraph, Groq (Qwen), and ChromaDB to eliminate hallucinations through document grading and dynamic Tavily web search fallback.
+        </p>
+        <div class="skills-grid" style="margin-bottom: 12px;">
+          <span class="skill-tag">LangGraph</span>
+          <span class="skill-tag">Groq</span>
+          <span class="skill-tag">ChromaDB</span>
+          <span class="skill-tag">Streamlit</span>
+        </div>
+        <a href="https://yash-nexus-agent.streamlit.app" target="_blank" class="btn">Live Demo</a>
+        <a href="https://github.com/yash9891sharma/NexusAgent" target="_blank" class="btn btn-secondary">GitHub Code</a>
+      </div>
+
+      <!-- Web-Based Calculator -->
+      <div class="project-card">
+        <h3>Web-Based Interactive Calculator</h3>
+        <p>
+          A responsive calculator application designed with clean UI, handling complex arithmetic calculations and real-time user input validation.
+        </p>
+        <div class="skills-grid" style="margin-bottom: 12px;">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+        </div>
+      </div>
+
+    </section>
+
   </div>
-</section>
+
 </body>
 </html>
